@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+Hello ! 👋<br><br>I am Shweta Patil, a Bachelor of Engineering graduate in Information Science <br>& Engineering from AMC Engineering College, Bengaluru, India.<br><br>I am a Data Science enthusiast and an aspiring Data Scientist. I am always <br>open to working on Machine Learning projects and Data-driven solutions.<br><br>I am passionate about transforming raw data into meaningful insights | <br>Connecting with Professionals Like You on LinkedIn<br><br>Welcome! I am thrilled to share my background and aspirations in the field <br>of Data Science and Machine Learning.<br><br>🎓 Education: My journey in Data Science began during my engineering studies, <br>where I discovered my passion for working with data. This curiosity led me to <br>pursue certifications in Data Science and complete hands-on ML projects that <br>strengthened my analytical and problem-solving skills.<br><br>💻 Skills: With a strong foundation in Information Science, my expertise spans <br>Python, SQL, Machine Learning, Exploratory Data Analysis, Feature Engineering, <br>and Data Visualization. I am proficient in libraries like Pandas, NumPy, <br>Scikit-learn, Matplotlib, and Seaborn.<br><br>🌱 Continuous Growth: I am currently interning as a Data Scientist at AI Variant, <br>Bengaluru, where I build end-to-end ML pipelines, perform data preprocessing, <br>and communicate insights through analytical reports. I am perpetually seeking <br>new challenges to enhance my skills and stay up-to-date with emerging technologies.<br><br>🚀 Career Aspirations: With dedication, curiosity, and a strong technical <br>foundation, I am confident in my ability to contribute to any Data Science or <br>Machine Learning team. I am actively seeking full-time opportunities in Data <br>Science, Machine Learning, or Data Analytics roles where I can make a real impact.<br><br>## 📊 GitHub Stats<br><br>![GitHub stats](https://github-readme-stats.vercel.app/api?username=shwetabp14&show_icons=true&theme=radical)
 
-<!--
-**shwetabp14/shwetabp14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/[LinkedIn](https://www.linkedin.com/in/shwetapatil1407)) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shwetapatil200314@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=shwetabp14&theme=radical&hide_border=false&include_all_commits=false&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=shwetabp14&theme=radical&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=shwetabp14&theme=radical&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+
+---
+[![](https://visitcount.itsvg.in/api?id=shwetabp14&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
